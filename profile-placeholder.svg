@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" role="img" aria-labelledby="title desc">
+  <title id="title">Profile photo placeholder</title>
+  <desc id="desc">Placeholder portrait image that can be replaced with a user's photo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9fcfb"/>
+      <stop offset="60%" stop-color="#e6f4ef"/>
+      <stop offset="100%" stop-color="#f4e6dc"/>
+    </linearGradient>
+    <linearGradient id="figure" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d7dee7"/>
+      <stop offset="100%" stop-color="#eef2f6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="900" rx="48" fill="url(#bg)"/>
+  <circle cx="660" cy="150" r="110" fill="#ffffff" fill-opacity="0.45"/>
+  <circle cx="145" cy="760" r="130" fill="#0e7a66" fill-opacity="0.08"/>
+  <rect x="64" y="64" width="672" height="772" rx="36" fill="none" stroke="#0e7a66" stroke-opacity="0.18" stroke-width="6"/>
+
+  <circle cx="400" cy="310" r="110" fill="url(#figure)"/>
+  <path d="M230 650c0-110 76-188 170-188s170 78 170 188v86H230z" fill="url(#figure)"/>
+
+  <text x="400" y="760" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#0a5748">
+    Replace with your photo
+  </text>
+  <text x="400" y="805" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#5b6470">
+    Change the image src in index.html
+  </text>
+</svg>
